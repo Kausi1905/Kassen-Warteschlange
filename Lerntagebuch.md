@@ -1,28 +1,46 @@
 # Intelligente Kassen-Warteschlange
 Ich entwickle ein C-Programm, das Kundinnen und Kunden mit unterschiedlichen Bearbeitungszeiten in einer Kassen-Warteschlange verwaltet, verschiedene Bedienreihenfolgen berechnet und deren Wartezeiten vergleicht.
 
+
 ## Donnerstag, den 26.11.2026 (Coaching):
-Bis zum Termin müssen wir einen Algorithmus überlegen, den man in der Programmiersprache C umsetzen möchte. Ich habe mich für die Kassen-Warteschlange entschieden. Im Termin wurden unterschiedliche Algorithmen diskutiert, ob sie für die Umsetzung in C geeignet wären und zudem wurden die C-Grundlagen wiederholt. 
 
 ### Planung: 
-## Was war für den aktuellen Zeitraum geplant?
-Bis zum Termin müssen wir einen Algorithmus überlegen, den man in der Programmiersprache C umsetzen möchte.
+Bis zum Termin müssen wir einen Algorithmus überlegen, den man in der Programmiersprache C umsetzen soll.
 
 ### Herausforderungen: 
-Welche konkreten technischen oder algorithmischen Probleme sind aufgetreten?
+Ich habe mich schwer getan für einen Algorithmus zu entscheiden. Zuerst wollte ich "Bin Packing" (Packprobleme) machen, aber da es viele Studenten machen wollten, musste ich mich umentscheiden.
+
 ### Lösungsansätze: 
-Wie wurde versucht, diese Probleme zu lösen (inkl. verworfener Ideen)?
+Ich habe eine Recherche durchgeführt, welches Projekt ich machen kann und bin dann auf die "Intelligente Kassen-Warteschlange" zugestoßen, das ich besser nachvollziehen kann als das Bin Packing.
+
 ### Ergebnisse: 
-Was wurde bis zum Coaching-Termin konkret erreicht?
-Ich habe mich für die Kassen-Warteschlange entschieden.
+Schließlich habe ich mich für die intelligente Kassen-Warteschlange entschieden.
 
 
 ## Donnerstag, den 03.12.2026 (Coaching):
+
 ### Planung:
-Was war für den aktuellen Zeitraum geplant?
+Die Aufgabe war mit seiner Projektidee auseinanderzusetzen.
+
 ### Herausforderungen:
-Welche konkreten technischen oder algorithmischen Probleme sind aufgetreten?
+Zuerst hatte ich Schwierigkeiten wie ich das Projekt umsetze bzw. wie ich damit beginne.
+
 ### Lösungsansätze: 
-Wie wurde versucht, diese Probleme zu lösen (inkl. verworfener Ideen)?
+Durch ChatGPT habe ich Ideen bekommen wie ich das Projekt starten kann.
+
 ### Ergebnisse: 
-Was wurde bis zum Coaching-Termin konkret erreicht?
+Ich habe mir Notizen gemacht worauf ich bei meinem Projekt achten möchte. Zuerst möchte ich mich nur auf zwei Algorithmen fokussieren: First come first served und Short Processing Time. Zudem möchte ich erstmals nur eine Kasse auswählen, und dann später die Anzahl der Kassen erweitern, und weitere Algorithmen oder Priorisierungen von Kunden nach Kriterien hinzufügen, wenn genug Zeit übrig bleibt.
+
+
+## Donnerstag, den 10.12.2026 (Coaching):
+
+### Planung:
+Unser Task ist mit Github zu beschäftigen, damit wir einen ungefähren Plan haben wie sie funktioniert und mit unserem Projekt anfangen.
+
+### Herausforderungen:
+Github habe ich noch nie verwendet, und muss erstmal versuchen ihre Funktion zu verstehen.
+
+### Lösungsansätze: 
+Durch rumklicken bzw. ausprobieren, habe ich eine ungefähre Ahnung wie Github verwendet wird.
+
+### Ergebnisse: 
