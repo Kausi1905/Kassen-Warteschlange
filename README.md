@@ -1,1 +1,1 @@
-
+## Mein Ziel des Projekts ist herauszufinden wie die Bedienreihenfolge von Kunden in Kassenwarteschlangen geändert werden soll, sodass die Wartezeiten der Kunden mit unterschiedlichen Bearbeitungszeiten kurz wie möglich sind. Dabei werde ich verschiedene Algorithmen mit ihren Wartezeiten vergleichen.
