@@ -1,5 +1,5 @@
 # Intelligente Kassen-Warteschlange
-Ich entwickle ein C-Programm, das Kundinnen und Kunden mit unterschiedlichen Bearbeitungszeiten in einer Kassen-Warteschlange verwaltet, verschiedene Bedienreihenfolgen berechnet und deren Wartezeiten vergleicht.
+Ich entwickle ein C-Programm, das Kunden mit unterschiedlichen Bearbeitungszeiten in einer Kassen-Warteschlange verwaltet, verschiedene Bedienreihenfolgen der Kunden berechnet und deren Wartezeiten vergleicht.
 
 
 ## Donnerstag, den 26.11.2026 (1. Coaching):
