@@ -1,6 +1,6 @@
 # Intelligente Kassen-Warteschlange
-Ich entwickle ein C-Programm, das Kunden mit unterschiedlichen Bearbeitungszeiten in einer Kassen-Warteschlange verwaltet, verschiedene Bedienreihenfolgen der Kunden berechnet und deren Wartezeiten vergleicht.
 
+Mein Ziel des Projekts ist herauszufinden wie die Bedienreihenfolge von Kunden in Kassenwarteschlangen geändert werden soll, sodass die Wartezeiten der Kunden mit unterschiedlichen Bearbeitungszeiten kurz wie möglich sind. Dabei werde ich verschiedene Algorithmen mit ihren Wartezeiten vergleichen.
 
 ## Donnerstag, den 26.11.2026 (1. Coaching):
 
@@ -17,7 +17,7 @@ Ich habe eine Recherche durchgeführt, welches Projekt ich machen kann und bin d
 Schließlich habe ich mich für die intelligente Kassen-Warteschlange entschieden.
 
 
-## Donnerstag, den 03.12.2026 (Coaching):
+## Donnerstag, den 03.12.2026 (2. Coaching):
 
 ### Planung:
 Die Aufgabe war mit seiner Projektidee auseinanderzusetzen.
@@ -32,7 +32,7 @@ Durch ChatGPT habe ich Ideen bekommen wie ich das Projekt starten kann.
 Ich habe mir Notizen gemacht worauf ich bei meinem Projekt achten möchte. Zuerst möchte ich mich nur auf zwei Algorithmen fokussieren: First come first served und Short Processing Time. Zudem möchte ich erstmals nur eine Kasse auswählen, und dann später die Anzahl der Kassen erweitern, und weitere Algorithmen oder Priorisierungen von Kunden nach Kriterien hinzufügen, wenn genug Zeit übrig bleibt.
 
 
-## Donnerstag, den 10.12.2026 (2. Coaching):
+## Donnerstag, den 10.12.2026 (3. Coaching):
 
 ### Planung:
 Unser Task ist mit Github zu beschäftigen, damit wir einen ungefähren Plan haben wie sie funktioniert und mit unserem Projekt anfangen.
