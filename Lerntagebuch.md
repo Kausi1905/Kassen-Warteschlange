@@ -2,7 +2,7 @@
 Ich entwickle ein C-Programm, das Kundinnen und Kunden mit unterschiedlichen Bearbeitungszeiten in einer Kassen-Warteschlange verwaltet, verschiedene Bedienreihenfolgen berechnet und deren Wartezeiten vergleicht.
 
 
-## Donnerstag, den 26.11.2026 (Coaching):
+## Donnerstag, den 26.11.2026 (1. Coaching):
 
 ### Planung: 
 Bis zum Termin müssen wir einen Algorithmus überlegen, den man in der Programmiersprache C umsetzen soll.
@@ -32,7 +32,7 @@ Durch ChatGPT habe ich Ideen bekommen wie ich das Projekt starten kann.
 Ich habe mir Notizen gemacht worauf ich bei meinem Projekt achten möchte. Zuerst möchte ich mich nur auf zwei Algorithmen fokussieren: First come first served und Short Processing Time. Zudem möchte ich erstmals nur eine Kasse auswählen, und dann später die Anzahl der Kassen erweitern, und weitere Algorithmen oder Priorisierungen von Kunden nach Kriterien hinzufügen, wenn genug Zeit übrig bleibt.
 
 
-## Donnerstag, den 10.12.2026 (Coaching):
+## Donnerstag, den 10.12.2026 (2. Coaching):
 
 ### Planung:
 Unser Task ist mit Github zu beschäftigen, damit wir einen ungefähren Plan haben wie sie funktioniert und mit unserem Projekt anfangen.
