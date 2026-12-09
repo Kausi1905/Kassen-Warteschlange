@@ -26,7 +26,7 @@ Die Aufgabe war mit seiner Projektidee auseinanderzusetzen.
 Zuerst hatte ich Schwierigkeiten wie ich das Projekt umsetze bzw. wie ich damit beginne.
 
 ### Lösungsansätze: 
-Durch ChatGPT habe ich Ideen bekommen wie ich das Projekt starten kann.
+Durch ChatGPT habe ich Ideen bekommen (Inspiration) wie ich das Projekt starten kann.
 
 ### Ergebnisse: 
 Ich habe mir Notizen gemacht worauf ich bei meinem Projekt achten möchte. Zuerst möchte ich mich nur auf zwei Algorithmen fokussieren: First come first served und Short Processing Time. Zudem möchte ich erstmals nur eine Kasse auswählen, und dann später die Anzahl der Kassen erweitern, und weitere Algorithmen oder Priorisierungen von Kunden nach Kriterien hinzufügen, wenn genug Zeit übrig bleibt.
@@ -38,10 +38,14 @@ Ich habe mir Notizen gemacht worauf ich bei meinem Projekt achten möchte. Zuers
 Unser Task ist mit Github zu beschäftigen, damit wir einen ungefähren Plan haben wie sie funktioniert und mit der Spezifikation des Projekts anfangen.
 
 ### Herausforderungen:
-Github habe ich noch nie verwendet, und muss erstmal versuchen ihre Funktion zu verstehen. Zudem muss man schauen was der erste Schritt im Projekt ist.
+Github habe ich noch nie verwendet, und muss erstmal versuchen ihre Funktion zu verstehen. 
+Eine weitere Herausforderung ist herauszufinden, was die ersten Schritte im Projekt sind.
 
 ### Lösungsansätze: 
-Durch rumklicken bzw. ausprobieren, habe ich eine ungefähre Ahnung wie Github verwendet wird. Durch Überlegungen wie ich das Projekt vorgehen kann, habe ich bei
+Durch rumklicken bzw. ausprobieren, habe ich eine ungefähre Ahnung wie Github verwendet wird. 
+Durch Überlegungen wie ich das Projekt vorgehen kann, habe ich meine Aufgaben im Laufe des Projekts bei "issues" in github eingetragen.
 
 ### Ergebnisse: 
-Ich verstehe ungefähr die Funktionsweise von Github.
+Ich verstehe ungefähr die Funktionsweise von github und weiß schon was ich als Erstes im Projekt machen möchte.
+
+## Donnerstag, den 17.12.2026 (4. Coaching):
