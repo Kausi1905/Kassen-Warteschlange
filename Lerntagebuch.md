@@ -35,12 +35,13 @@ Ich habe mir Notizen gemacht worauf ich bei meinem Projekt achten möchte. Zuers
 ## Donnerstag, den 10.12.2026 (3. Coaching):
 
 ### Planung:
-Unser Task ist mit Github zu beschäftigen, damit wir einen ungefähren Plan haben wie sie funktioniert und mit unserem Projekt anfangen.
+Unser Task ist mit Github zu beschäftigen, damit wir einen ungefähren Plan haben wie sie funktioniert und mit der Spezifikation des Projekts anfangen.
 
 ### Herausforderungen:
-Github habe ich noch nie verwendet, und muss erstmal versuchen ihre Funktion zu verstehen.
+Github habe ich noch nie verwendet, und muss erstmal versuchen ihre Funktion zu verstehen. Zudem muss man schauen was der erste Schritt im Projekt ist.
 
 ### Lösungsansätze: 
-Durch rumklicken bzw. ausprobieren, habe ich eine ungefähre Ahnung wie Github verwendet wird.
+Durch rumklicken bzw. ausprobieren, habe ich eine ungefähre Ahnung wie Github verwendet wird. Durch Überlegungen wie ich das Projekt vorgehen kann, habe ich bei
 
 ### Ergebnisse: 
+Ich verstehe ungefähr die Funktionsweise von Github.
