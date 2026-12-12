@@ -49,3 +49,9 @@ Durch Überlegungen wie ich das Projekt vorgehen kann, habe ich meine Aufgaben i
 Ich verstehe ungefähr die Funktionsweise von github und weiß schon was ich als Erstes im Projekt machen möchte.
 
 ## Donnerstag, den 17.12.2026 (4. Coaching):
+
+### Planung:
+Aufgabe: Arbeiten am Projekt. 1.Aufgabe: Testdaten für Kunden anlegen.
+### Herausforderungen:
+### Lösungsansätze:
+### Ergebnisse:
