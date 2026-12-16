@@ -53,13 +53,13 @@ Ich verstehe ungefähr die Funktionsweise von github und weiß schon was ich als
 ### Planung:
 Aufgabe: Arbeiten am Projekt. 1.Aufgabe: Testdaten für Kunden anlegen. Visualisierung des Projekts auf Papier erledigen.
 ### Herausforderungen:
-Ich weiß nicht wie man eine CSV Datei erstellt.
+Ich weiß nicht wie man eine CSV Datei (Textdatei) erstellt.
 ### Lösungsansätze:
 Recherche
 ### Ergebnisse:
-CSV Datei mit Kundendaten angelegt in Visual Studio, 
-Nur auf diese Daten geachtet: Kundennummer;Artikelmenge;Ankunftszeitpunkt;Bearbeitungszeitpunkt;
-Daten nach Ankunftszeitpunkt aufsteigend sortiert. Sortierung im Algorithmus nicht nötig.
+Textdatei mit Kundendaten in Visual Studio angelegt, 
+Nur auf diese Daten geachtet: Kundennummer;Artikelmenge;Ankunftszeitpunkt;Bearbeitungszeitpunkt.
+Daten nach Ankunftszeitpunkt aufsteigend sortiert -> Sortierung im Algorithmus nicht nötig.
 Mehr Kunden sind noch nötig. Bis jetzt nur 10 Kunden in Kundendaten.
 Bearbeitungszeit wurde auf 0 gesetzt, 0 dient als Platzhalter, Programm rechnet Bearbeitungszeit selber aus.
-Visualisierung meines Projekts auf weißen Papier (selber gezeichnet)
+Visualisierung meines Projekts auf Papier (selber gezeichnet)
