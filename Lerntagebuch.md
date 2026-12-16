@@ -57,3 +57,8 @@ Ich weiß nicht wie man eine CSV Datei erstellt.
 ### Lösungsansätze:
 Recherche
 ### Ergebnisse:
+CSV Datei mit Kundendaten angelegt in Visual Studio, 
+Nur auf diese Daten geachtet: Kundennummer;Artikelmenge;Ankunftszeitpunkt;Bearbeitungszeitpunkt;
+Daten nach Ankunftszeitpunkt aufsteigend sortiert. Sortierung im Algorithmus nicht nötig.
+Mehr Kunden sind noch nötig. Bis jetzt nur 10 Kunden in Kundendaten.
+Bearbeitungszeit wurde auf 0 gesetzt, 0 dient als Platzhalter, Programm rechnet Bearbeitungszeit selber aus.
