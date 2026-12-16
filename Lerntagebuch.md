@@ -53,5 +53,7 @@ Ich verstehe ungefähr die Funktionsweise von github und weiß schon was ich als
 ### Planung:
 Aufgabe: Arbeiten am Projekt. 1.Aufgabe: Testdaten für Kunden anlegen.
 ### Herausforderungen:
+Ich weiß nicht wie man eine CSV Datei erstellt.
 ### Lösungsansätze:
+Recherche
 ### Ergebnisse:
