@@ -63,3 +63,9 @@ Daten nach Ankunftszeitpunkt aufsteigend sortiert -> Sortierung im Algorithmus n
 Mehr Kunden sind noch nötig. Bis jetzt nur 10 Kunden in Kundendaten.
 Bearbeitungszeit wurde auf 0 gesetzt, 0 dient als Platzhalter, Programm rechnet Bearbeitungszeit selber aus.
 Visualisierung meines Projekts auf Papier (selber gezeichnet)
+
+## Freitag, den 18.12.2026 (5. Coaching):
+### Planung:
+### Herausforderungen:
+### Lösungsansätze:
+### Ergebnisse:
