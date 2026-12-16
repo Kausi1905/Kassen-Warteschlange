@@ -51,7 +51,7 @@ Ich verstehe ungefähr die Funktionsweise von github und weiß schon was ich als
 ## Donnerstag, den 17.12.2026 (4. Coaching):
 
 ### Planung:
-Aufgabe: Arbeiten am Projekt. 1.Aufgabe: Testdaten für Kunden anlegen.
+Aufgabe: Arbeiten am Projekt. 1.Aufgabe: Testdaten für Kunden anlegen. Visualisierung des Projekts auf Papier erledigen.
 ### Herausforderungen:
 Ich weiß nicht wie man eine CSV Datei erstellt.
 ### Lösungsansätze:
@@ -62,3 +62,4 @@ Nur auf diese Daten geachtet: Kundennummer;Artikelmenge;Ankunftszeitpunkt;Bearbe
 Daten nach Ankunftszeitpunkt aufsteigend sortiert. Sortierung im Algorithmus nicht nötig.
 Mehr Kunden sind noch nötig. Bis jetzt nur 10 Kunden in Kundendaten.
 Bearbeitungszeit wurde auf 0 gesetzt, 0 dient als Platzhalter, Programm rechnet Bearbeitungszeit selber aus.
+Visualisierung meines Projekts auf weißen Papier (selber gezeichnet)
