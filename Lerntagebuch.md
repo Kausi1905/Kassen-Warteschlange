@@ -73,3 +73,9 @@ Kenne mich mit diesen Funktionen nicht so gut aus.
 Herr Auer hat mir beim Ansatz geholfen.
 ### Ergebnisse:
 Programm liest die CSV Datei mit Kundendaten. Kundendaten werden mit sscanf eingelesen, und mit struct werden die Eigenschaften der Kunden dargestellt.
+
+## Donnerstag, den 07.01.2027 (6. Coaching):
+### Planung:
+### Herausforderungen:
+### Lösungsansätze:
+### Ergebnisse:
