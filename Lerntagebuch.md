@@ -66,6 +66,10 @@ Visualisierung meines Projekts auf Papier (selber gezeichnet)
 
 ## Freitag, den 18.12.2026 (5. Coaching):
 ### Planung:
+CSV Datei mit Kundendaten lesen lassen. Kundendaten mit sscanf einlesen lassen, und mit struct sie strukturieren.
 ### Herausforderungen:
+Kenne mich mit diesen Funktionen nicht so gut aus.
 ### Lösungsansätze:
+Herr Auer hat mir beim Ansatz geholfen.
 ### Ergebnisse:
+Programm liest die CSV Datei mit Kundendaten. Kundendaten werden mit sscanf eingelesen, und mit struct werden die Eigenschaften der Kunden dargestellt.
